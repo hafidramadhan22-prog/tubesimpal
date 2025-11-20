@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pisang - Buat Struk Baru</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <a class="brand" href="#">
+          <div class="brand-badge">🍌</div>
+          <div>
+            <div class="brand-title">Pisang</div>
+            <div class="brand-sub">Pisah Uang</div>
+          </div>
+        </a>
+        <div class="row" style="gap:8px">
+          <div class="muted">Halo, Demo User</div>
+          <button class="btn btn-ghost">Logout</button>
+        </div>
+      </div>
+
+      <h2 style="text-align:center;margin:0 0 4px;font-size:24px">Buat Struk Baru</h2>
+      <div class="muted" style="text-align:center;margin-bottom:20px">Patungan jadi mudah</div>
+
+      <div class="grid">
+        <div class="col" style="display:grid;gap:16px">
+          <div class="card">
+            <div class="row" style="justify-content:space-between;margin-bottom:10px">
+              <div class="section-title">Setup</div>
+              <div class="row" style="gap:8px">
+                <div class="tab active">Participants</div>
+                <div class="tab">Items</div>
+              </div>
+            </div>
+            <div class="row" style="gap:8px">
+              <input class="input" placeholder="Enter name">
+              <button class="btn btn-success">Add</button>
+            </div>
+            <ul class="list" style="margin-top:12px">
+              <li class="list-item"><span>Contoh Peserta</span><button class="btn btn-ghost">Hapus</button></li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="section-title">Split Items</div>
+            <div class="muted">No items added yet. Add your first item to get started!</div>
+          </div>
+        </div>
+
+        <div class="col" style="display:grid;gap:16px">
+          <div class="card">
+            <div class="section-title">Adjustments</div>
+            <label class="label">Tip (%)</label>
+            <input class="input" value="15">
+            <div style="height:10px"></div>
+            <label class="label">Tax (%)</label>
+            <input class="input" value="0">
+          </div>
+
+          <div class="card">
+            <div class="section-title">Summary</div>
+            <div class="summary-row"><span>Subtotal:</span><span>Rp 0</span></div>
+            <div class="summary-row"><span>Tip (15%):</span><span>Rp 0</span></div>
+            <div class="summary-row"><span>Tax (0%):</span><span>Rp 0</span></div>
+            <div class="summary-total"><span>Total:</span><span>Rp 0</span></div>
+          </div>
+
+          <button class="btn btn-success btn-full">Share Struk</button>
+          <button class="btn btn-ghost btn-full">Reset All</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
